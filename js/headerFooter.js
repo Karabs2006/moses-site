@@ -19,10 +19,10 @@ header.innerHTML =
         <a href="">Home</a>
     </ul>
     <ul>
-        <a href="">Gallery</a>
+        <a href="">Artwork</a>
     </ul>
     <ul>
-        <a href="">Artwork</a>
+        <a href="">Services</a>
     </ul>
 
 
