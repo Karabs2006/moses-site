@@ -16,10 +16,10 @@ head.innerHTML +=
 header.innerHTML = 
 `<nav>
     <ul>
-        <a href="">Home</a>
+        <a href="">Artwork</a>
     </ul>
     <ul>
-        <a href="">Artwork</a>
+        <a href="">Gallery</a>
     </ul>
     <ul>
         <a href="">Services</a>
@@ -34,14 +34,14 @@ footer.innerHTML =
 `
     <div class="designer-section">
         <h2>Web Design by:</h2>
-        <img src="./media/logo.png">
+        <img src="../media/logo.png">
     </div>
 
     <button type="button" class="return-btn">Back to top</button>
 
-    <div class="contact section">
+    <div class="contact-section">
         <h2>Cellphone</h2>
-        <p>0123456789</p>
+        <p>067 142 7657</p>
         <br>
         <h2>Email</h2>
         <p>Sandile.moses@gmail.com</p>
@@ -53,3 +53,36 @@ footer.innerHTML =
 
 
 `
+
+const returnBtn = document.querySelector(".return-btn");
+
+returnBtn.addEventListener("mouseenter", ()=>{
+
+    gsap.to(returnBtn, {
+        scaleX: 1.06
+    })
+})
+
+returnBtn.addEventListener("mouseleave", ()=>{
+
+    gsap.to(returnBtn, {
+        scaleX: 1
+    })
+})
+
+const navLinks = document.querySelectorAll("nav ul");
+
+navLinks.forEach((link)=>{
+
+    link.addEventListener("mouseenter", ()=>{
+        gsap.to(link, {
+            y: -5
+        })
+    })
+
+    link.addEventListener("mouseleave", ()=>{
+        gsap.to(link, {
+            y: 0
+        })
+    })
+})

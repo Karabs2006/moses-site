@@ -1,3 +1,12 @@
+
+@font-face {
+  font-family: 'Boska';
+  src: url('../media/fonts/Boska/Boska-Variable.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
 .gallery-img{
     /*
         display: block;
@@ -28,6 +37,23 @@
 .gallery-hero h1{
     
     color: antiquewhite;
-    font-family: "Cormorant Garamond", serif;
+    font-family: "Boska", "Cormorant Garamond", serif;
     text-align: center;
+}
+
+@media (max-width: 480px){
+
+    .image-container{
+    column-count: 2;
+    column-gap: 0rem;
+    width: 100%;;
+    margin: 0;
+     
+}
+
+h1{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+    
 }

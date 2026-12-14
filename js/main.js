@@ -266,4 +266,42 @@ platforms.forEach((platform) =>{
     }
 })
 
+const artistContainer = document.querySelector(".artist-container");
+
+const artists = [
+    {   name: "MF DOOM",
+        imgId: "01" 
+    },
+    {   name: "Earl Sweatshirt",
+        imgId: "02" 
+    },
+    {   name: "Daniel Ceasar",
+        imgId: "03" 
+    },
+    {   name: "Dean Blunt",
+        imgId: "04" 
+    },
+    {   name: "Smino",
+        imgId: "05" 
+    },
+    {   name: "Isiah Rashad",
+        imgId: "06" 
+    },
+
+]
+
+artists.forEach((artist)=>{
+
+    const card = document.createElement("div");
+    card.classList.add("artist-card")
+
+    card.innerHTML = `
+
+        <img src="../media/artist_images/${artist.imgId}.jpg">
+        <h2>${artist.name}</h2>
+    
+    `
+
+    artistContainer.appendChild(card);
+})
 

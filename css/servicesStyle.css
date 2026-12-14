@@ -1,0 +1,88 @@
+@font-face {
+  font-family: 'Boska';
+  src: url('../media/fonts/Boska/Boska-Variable.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.service-card-container{
+        display: flex;
+       
+    }
+
+.service-card{
+    
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    background-color: #121212;
+    padding: 20px;
+    
+   
+}
+
+.service-card img{
+    width: 15em;
+    height: 20em;
+    flex-shrink: 0;
+    margin-bottom: 10px;
+
+}
+
+.img-holder{
+    width: 17em;
+    height: 16em;
+    border-radius: 20px;
+    background-position: 70% 70%;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-bottom: 20px;
+}
+
+.warning{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    padding: 10px;
+    text-align: center;
+    color: aliceblue;
+    margin-bottom: 20px;
+    /*
+    background-color: #E5211D;
+    width: 50%;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    */
+
+}
+
+.card-info{
+
+    font-family: "Boska", "Cormorant Garamond", serif;
+    font-size: large;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 8px
+}
+
+@media (max-width: 480px){
+
+    .service-card-container{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    
+    }
+
+    .card-info{
+        width: 100%;
+    }
+    h1{
+        margin-top: 20px;
+    }
+
+}

@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="./css/style.css">
     <script src="./js/main.js" defer></script>
     <script src="./js/headerFooter.js" defer></script>
+    <script src="./js/scroller.js" defer></script>
     <title>Home</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,100 +14,111 @@
     <link href="https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap" rel="stylesheet">
     
 </head>
-<header>
 
-</header>
 <body>
-    <section id="hero-section">
+    <header></header>
 
-        <!--
-        <video autoplay muted loop playsinline poster="fallback-image.jpg" id="bg-video" onloadstart="this.playbackRate = 0.5;">
-            <source src="./media/bg-video.mp4" type="video/mp4">
-            Your browser does not support HTML5 video.
-        </video>
-        -->
-        
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <section id="hero-section">
 
-        <div class="hero-info">
-            <h1>Sandile Molefe</h1>
-        </div>
+                <!--
+                <video autoplay muted loop playsinline poster="fallback-image.jpg" id="bg-video" onloadstart="this.playbackRate = 0.5;">
+                    <source src="./media/bg-video.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+                -->
+                
 
-        <div class="img-container">
-             <div class="hero-img wrapped-object">
+                <div class="hero-info">
+                    <h1>Sandile Molefe</h1>
+                </div>
 
-        </div>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris</p>
-        </div>
-       
+                <div class="img-container">
+                    <div class="hero-img wrapped-object">
 
-        
-        
-    </section>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris</p>
+                </div>
+            
 
-    <section id="gallery">
-        <div class="gallery-info">
-            <h1>Gallery</h1>
-            <button type="button" class="page-btn">See More</button>
-        </div>
-    </section>
+                
+                
+            </section>
 
-    <section id="artwork-section">
-        <section class="artwork-intro">
-            <h1>Artwork</h1>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="arrow"><path  d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z"/></svg>
-        </section>
-
-        <div class="artwork-images-container">
-
-
-        </div>
-
-    </section>
-
-    <section class="services-section">
-        <div class="services-img">
-
-        </div>
-        <div class="services-info">
-            <h1>Services</h1>
-            <button type="button" class="page-btn">See More</button>
-        </div>
-    </section>
-
-    <section id="social-section">
-        
-
-        <section class="social-content">
-
-            <section class="social-info">
-                <section class="social-header">
-                    <h1>Connect</h1>
-                    
-                    <svg >
-                    <path
-                        class="nav-line"
-                        d="M20 5 L650 5"
-                        stroke-dasharray="0"
-                        stroke-dashoffset="1"
-                    />
-                    </svg>
-                </section>
-
-                <div class="social-links">
-                    
+            <section id="gallery">
+                <div class="gallery-info">
+                    <h1>Gallery</h1>
+                    <button type="button" class="page-btn">See More</button>
                 </div>
             </section>
-            <div class="social-image">
+
+            <section id="artwork-section">
+                <section class="artwork-intro">
+                    <h1>Artwork</h1>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="arrow"><path  d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z"/></svg>
+                </section>
+
+                <div class="artwork-images-container">
+
+
+                </div>
+
+            </section>
+
+            <section class="services-section">
+                <div class="services-img">
+
+                </div>
+                <div class="services-info">
+                    <h1>Services</h1>
+                    <button type="button" class="page-btn">See More</button>
+                </div>
+            </section>
+
+            <section id="music-section">
+                <h1>Favourite Artists</h1>
                 
-            </div>
+                <div class="artist-container"></div>
+            </section>
 
-        </section>
+            <section id="social-section">
+                
 
-    </section>
+                <section class="social-content">
 
+                    <section class="social-info">
+                        <section class="social-header">
+                            <h1>Connect</h1>
+                            
+                            <svg >
+                            <path
+                                class="nav-line"
+                                d="M20 5 L650 5"
+                                stroke-dasharray="0"
+                                stroke-dashoffset="1"
+                            />
+                            </svg>
+                        </section>
+
+                        <div class="social-links">
+                            
+                        </div>
+                    </section>
+                    <div class="social-image">
+                        
+                    </div>
+
+                </section>
+
+            </section>
+
+        </div>
+    </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/DrawSVGPlugin.js"></script>
+    
 </body>
 <footer>
 
