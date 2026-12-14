@@ -58,7 +58,7 @@ footer.innerHTML =
 `
     <div class="designer-section">
         <h2>Web Design by:</h2>
-        <img src="../media/logo.png">
+        <img src=${isHomePage ? "./media/logo.png" : "../media/logo.png"}>
     </div>
 
     <button type="button" class="return-btn">Back to top</button>
