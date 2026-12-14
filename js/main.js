@@ -297,7 +297,7 @@ artists.forEach((artist)=>{
 
     card.innerHTML = `
 
-        <img src="../media/artist_images/${artist.imgId}.jpg">
+        <img src="./media/artist_images/${artist.imgId}.jpg">
         <h2>${artist.name}</h2>
     
     `

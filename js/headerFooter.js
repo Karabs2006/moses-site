@@ -73,9 +73,6 @@ footer.innerHTML =
     
     </div>
 
-
-
-
 `
 
 const returnBtn = document.querySelector(".return-btn");

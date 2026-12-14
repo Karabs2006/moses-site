@@ -36,7 +36,7 @@ images.forEach(img => {
 });
 */
 
-function createCollage(imgCount, folderName, imgName, imgContainer){
+async function createCollage(imgCount, folderName, imgName, imgContainer){
     
     for(let i = 1; i <= imgCount ; i++){
 
