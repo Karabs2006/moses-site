@@ -26,7 +26,8 @@
     border: 2px solid black;
 }
 
-.image-container{
+.image-container,
+.gallery-img-container{
     column-count: 4;
     column-gap: 0rem;
     width: 100%;;
@@ -43,7 +44,8 @@
 
 @media (max-width: 480px){
 
-    .image-container{
+    .image-container,
+    .gallery-img-container{
     column-count: 2;
     column-gap: 0rem;
     width: 100%;;

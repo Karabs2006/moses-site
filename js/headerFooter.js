@@ -13,22 +13,46 @@ head.innerHTML +=
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 `
 
+const isHomePage = !window.location.pathname.includes("/html/");
+
+const pages = [
+    {
+        name: "Artwork",
+        indexPath: "./html/artwork.html",
+        path: "./artwork.html"
+    },
+
+    {
+        name: "Gallery",
+        indexPath: "./html/gallery.html",
+        path: "./gallery.html"
+    },
+
+    {
+        name: "Services",
+        indexPath: "./html/services.html",
+        path: "./services.html"
+    }
+]
+
+
+
 header.innerHTML = 
 `<nav>
-    <ul>
-        <a href="">Artwork</a>
-    </ul>
-    <ul>
-        <a href="">Gallery</a>
-    </ul>
-    <ul>
-        <a href="">Services</a>
-    </ul>
-
-
-
 </nav>
 `
+
+const nav = document.querySelector("header nav");
+
+pages.forEach(page=>{
+    nav.insertAdjacentHTML("beforeend", `
+
+        <ul>
+        <a href=${isHomePage ? page.indexPath : page.path}>${page.name}</a>
+        </ul>
+        
+        `)
+})
 
 footer.innerHTML = 
 `
@@ -76,13 +100,15 @@ navLinks.forEach((link)=>{
 
     link.addEventListener("mouseenter", ()=>{
         gsap.to(link, {
-            y: -5
+            y: -2,
+            duration: 0.1
         })
     })
 
     link.addEventListener("mouseleave", ()=>{
         gsap.to(link, {
-            y: 0
+            y: 0,
+            duration: 0.1
         })
     })
 })
