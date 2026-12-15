@@ -43,7 +43,7 @@ async function createCollage(imgCount, folderName, imgName, imgContainer){
         if (!imgContainer) return;
 
     imgContainer.innerHTML += `
-        <img class="gallery-img" id = "img-${i}" src="../media/${folderName}/${imgName} (${i}).jpeg">
+        <img class="gallery-img" id = "img-${i}" src="../media/${folderName}/${imgName} (${i}).jpeg" loading="lazy">
 
     `
     }
