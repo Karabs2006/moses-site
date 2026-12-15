@@ -2,6 +2,8 @@ const header = document.querySelector("header");
 const footer = document.querySelector("footer");
 const head = document.querySelector("head");
 
+gsap.registerPlugin(ScrollToPlugin)
+
 
 head.innerHTML += 
 `<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,8 +40,11 @@ const pages = [
 
 
 header.innerHTML = 
-`<nav>
-</nav>
+`
+<img src=${isHomePage ? "./media/home.jpeg" : "../media/home.jpeg"} class="home-img">
+    <nav>
+        
+    </nav>
 `
 
 const nav = document.querySelector("header nav");
@@ -75,6 +80,7 @@ footer.innerHTML =
 
 `
 
+//RETURN BUTTON
 const returnBtn = document.querySelector(".return-btn");
 
 returnBtn.addEventListener("mouseenter", ()=>{
@@ -88,6 +94,14 @@ returnBtn.addEventListener("mouseleave", ()=>{
 
     gsap.to(returnBtn, {
         scaleX: 1
+    })
+})
+
+returnBtn.addEventListener("click",()=>{
+    gsap.to(window, {
+        scrollTo: header,
+        ease: "power3.Out",
+        duration: 0.8
     })
 })
 
@@ -107,5 +121,54 @@ navLinks.forEach((link)=>{
             y: 0,
             duration: 0.1
         })
+    })
+})
+
+const homeBtn = document.querySelector(".home-img");
+
+homeBtn.addEventListener("mouseenter", ()=>{
+    gsap.to(homeBtn, {
+        rotation: -8,
+        scale: 1.1,
+        duration: 0.3
+    })
+})
+
+homeBtn.addEventListener("mouseleave", ()=>{
+    gsap.to(homeBtn, {
+        rotation: 8,
+        scale: 1,
+        duration: 0.3
+    })
+})
+
+homeBtn.addEventListener("click", ()=>{
+    isHomePage ? window.location.href="" : window.location.href = "../index.html"
+})
+
+const generalPageBtns = document.querySelectorAll(".page-btn");
+
+generalPageBtns.forEach((button)=>{
+
+    let btnTl = gsap.timeline({paused: true, defaults: {duration: 0.2}});
+
+    btnTl.to(button, {
+        scale: 1.05,
+        backgroundColor: "aliceblue",
+        color: "#121212",
+        
+        
+    },0)
+    
+    button.addEventListener("mouseenter", ()=>{
+
+        btnTl.restart();
+        
+    })
+
+    button.addEventListener("mouseleave", ()=>{
+
+        btnTl.reverse();
+        
     })
 })

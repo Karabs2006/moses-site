@@ -15,6 +15,7 @@
 header{
     padding: 30px;
     display: flex;
+    align-items: center;
     justify-content: center;
 }
 
@@ -25,6 +26,20 @@ header nav{
     
 }
 
+.home-img{
+    border-radius: 50%;
+    width: 2.6em;
+    height: 2.6em;
+    border: 2px solid aliceblue;
+    position: fixed;
+    left: 2%;
+    z-index: 1000;
+    
+    
+}
+.home-img:hover{
+    cursor: pointer;
+}
 
 a{
     text-decoration: none;
@@ -133,8 +148,9 @@ h1{
     padding: 20px;
     background-color: #121212;
     color: antiquewhite;
-    border: none;
+    border: 2px solid #121212;
     border-radius: 10px;
+
 }
 
 .page-btn:hover{
@@ -308,6 +324,7 @@ footer img{
 }
 
 .services-info{
+
     text-align: center;
     padding: 10px;
 }
@@ -353,6 +370,7 @@ footer img{
 .artist-container{
     display: flex;
     overflow-x: auto;
+    scrollbar-width: none; 
     gap: 20px;
     padding: 20px;
 
@@ -362,7 +380,12 @@ footer img{
 
     header{
         padding-top: 10px;
-        margin-bottom: 10px;
+        margin-bottom: 7px;
+        margin-top: 30px;
+    }
+    
+    .home-img{
+        left: 8%;
     }
 
     header nav{
@@ -486,8 +509,10 @@ footer{
 .contact-section{
    margin-left: 10px;
 }
+
 .return-btn{
     padding: 25px;
+    align-items: center;
 }
 
     .gallery-info{
