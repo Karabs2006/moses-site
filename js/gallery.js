@@ -110,7 +110,8 @@ async function createCollage(imgCount, folderName, imgName, imgContainer){
         // 4. Reveal the images smoothly and attach hover animations
 
         loadingTl.pause()
-        loadingArea.textContent = ""
+        //loadingArea.textContent = ""
+        loadingArea.style.display = "none"
 
         gsap.to(imgContainer, {
             opacity: 1,
