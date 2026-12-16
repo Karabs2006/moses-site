@@ -41,8 +41,9 @@
     justify-content: center;
     align-items: center;
     width: 100%;
-    padding-left: 10%;
+    padding-left: 12%;
     margin-top: 3%;
+    height: 50vh;
 }
 
 .loading-circle{
@@ -70,6 +71,16 @@
 h1{
     margin-top: 20px;
     margin-bottom: 10px;
+}
+
+.loading-circle{
+    r: 20;
+}
+
+.loading-area{
+    width: 70%;
+    height: 60vh;
+    margin-left: 8%;
 }
     
 }
