@@ -24,7 +24,7 @@
     break-inside: avoid;
     margin: 0;
     border: 2px solid black;
-    opacity: 0;
+    
 }
 
 .image-container,
@@ -32,10 +32,23 @@
     column-count: 4;
     column-gap: 0rem;
     width: 100%;;
-     margin: 0;
+    margin: 0;
+    opacity: 0;
      
 }
+.loading-area{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding-left: 10%;
+    margin-top: 3%;
+}
 
+.loading-circle{
+    padding: 0;
+    margin: 0;
+}
 .gallery-hero h1{
     
     color: antiquewhite;

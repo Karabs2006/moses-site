@@ -35,12 +35,43 @@ images.forEach(img => {
     
 });
 */
+const loadingArea = document.querySelector(".loading-area");
+
+loadingArea.innerHTML =
+    `
+        <svg>
+            <circle class ="loading-circle" cx="60" cy="60" r="60" />
+        </svg>
+
+        <svg>
+            <circle class ="loading-circle" cx="60" cy="60" r="60"  />
+        </svg>
+
+        <svg>
+            <circle class ="loading-circle" cx="60" cy="60" r="60"  />
+        </svg>
+    `
 
 
+const loadingBubbles = document.querySelectorAll(".loading-circle");
+
+const loadingTl = gsap.timeline({paused: true});
+
+loadingTl.to(loadingBubbles, {
+    fill: "#f0f8ff",
+    scale: 1.02,
+    stagger: 0.1,
+    repeat: -1,
+    yoyo: true,
+    duration: 0.1
+   
+
+})
 
 async function createCollage(imgCount, folderName, imgName, imgContainer){
     
     let html = "";
+    loadingTl.restart()
     
     for(let i = 1; i <= imgCount ; i++){
 
@@ -58,7 +89,7 @@ async function createCollage(imgCount, folderName, imgName, imgContainer){
     //const images = document.querySelectorAll(".gallery-img");
 
     // GOOGLE CODE
-    
+
         const images = Array.from(imgContainer.querySelectorAll(".gallery-img"));
 
         // 2. Create a Promise for every image that resolves when it finishes loading (or fails)
@@ -77,10 +108,14 @@ async function createCollage(imgCount, folderName, imgName, imgContainer){
         await Promise.all(imagePromises);
 
         // 4. Reveal the images smoothly and attach hover animations
-        gsap.to(images, {
+
+        loadingTl.pause()
+        //loadingArea.textContent = ""
+
+        gsap.to(imgContainer, {
             opacity: 1,
             duration: 0.2,
-            stagger: 0.05 // Optional: cascades them in nicely once ready
+            
         });
     
     // END OF GOOGLE CODE
