@@ -305,3 +305,18 @@ artists.forEach((artist)=>{
     artistContainer.appendChild(card);
 })
 
+
+const serviceBtn = document.querySelector("#services-btn");
+const galleryBtn = document.querySelector("#gallery-btn");
+
+
+function createPageClick(button, path){
+
+    button.addEventListener("click", ()=>{
+
+        window.location.href = path
+    })
+}
+
+createPageClick(serviceBtn, "./html/services.html");
+createPageClick(galleryBtn, "./html/gallery.html")

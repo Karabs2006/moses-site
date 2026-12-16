@@ -36,6 +36,8 @@ images.forEach(img => {
 });
 */
 
+
+
 async function createCollage(imgCount, folderName, imgName, imgContainer){
     
     let html = "";
@@ -45,14 +47,43 @@ async function createCollage(imgCount, folderName, imgName, imgContainer){
         if (!imgContainer) return;
 
     html+= `
-        <img class="gallery-img" id = "img-${i}" src="../media/${folderName}/${imgName} (${i}).jpeg" loading="lazy">
+        <img class="gallery-img" id = "img-${i}" src="../media/${folderName}/${imgName} (${i}).jpeg">
 
     `
     }
 
+
     imgContainer.innerHTML = html;
 
-    const images = document.querySelectorAll(".gallery-img");
+    //const images = document.querySelectorAll(".gallery-img");
+
+    // GOOGLE CODE
+    
+        const images = Array.from(imgContainer.querySelectorAll(".gallery-img"));
+
+        // 2. Create a Promise for every image that resolves when it finishes loading (or fails)
+        const imagePromises = images.map(img => {
+            return new Promise((resolve) => {
+                if (img.complete) {
+                    resolve(); // Already cached/loaded
+                } else {
+                    img.addEventListener("load", resolve, { once: true });
+                    img.addEventListener("error", resolve, { once: true }); // Prevents 1 broken image from hanging the whole collage
+                }
+            });
+        });
+
+        // 3. Pause here until ALL images are completely loaded
+        await Promise.all(imagePromises);
+
+        // 4. Reveal the images smoothly and attach hover animations
+        gsap.to(images, {
+            opacity: 1,
+            duration: 0.2,
+            stagger: 0.05 // Optional: cascades them in nicely once ready
+        });
+    
+    // END OF GOOGLE CODE
 
     images.forEach(img => {
 
