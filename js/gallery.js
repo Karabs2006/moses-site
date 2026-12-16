@@ -111,7 +111,7 @@ async function createCollage(imgCount, folderName, imgName, imgContainer){
 
         loadingTl.pause()
         //loadingArea.textContent = ""
-        loadingArea.style.display = "none"
+        //loadingArea.style.display = "none"
 
         gsap.to(imgContainer, {
             opacity: 1,
