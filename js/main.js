@@ -9,6 +9,10 @@ const socialSection = document.querySelector(".social-content");
 const navLine = document.querySelector(".nav-line");
 const mainHeading = document.querySelector(".hero-info h1");
 
+
+
+
+
 gsap.to(mainHeading, {
     opacity: 1,
     duration: 2,
@@ -20,14 +24,14 @@ const artImages = [
     "artwork_01.jpeg",
     "artwork_02.jpeg",
     "artwork_03.jpeg",
-    "artwork_01.jpeg",
-    "artwork_02.jpeg",
-    "artwork_03.jpeg",
-    "artwork_01.jpeg",
-    "artwork_02.jpeg",
-    "artwork_03.jpeg",
-    "artwork_01.jpeg",
-    "artwork_02.jpeg",
+    "artwork_04.jpeg",
+    "artwork_05.jpeg",
+    "artwork_06.jpeg",
+    "artwork_07.jpeg",
+    "artwork_08.jpeg",
+    "artwork_09.jpeg",
+    "artwork_10.jpeg",
+    
 ]
 
 const platforms = [
@@ -199,6 +203,10 @@ arrowTl.restart();
 })
 artworkHeader.addEventListener("mouseleave",()=>{
 arrowTl.reverse();
+})
+
+artworkHeader.addEventListener("click", ()=>{
+    window.location.href = "./html/artwork.html"
 })
 
 const socialTl = gsap.timeline({paused: true});
