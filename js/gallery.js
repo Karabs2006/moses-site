@@ -39,16 +39,16 @@ const loadingArea = document.querySelector(".loading-area");
 
 loadingArea.innerHTML =
     `
-        <svg>
-            <circle class ="loading-circle" cx="60" cy="60" r="60" />
+        <svg width="24" height="24" viewBox="0 0 120 120">
+            <circle class="loading-circle" cx="60" cy="60" r="50" />
         </svg>
 
-        <svg>
-            <circle class ="loading-circle" cx="60" cy="60" r="60"  />
+        <svg width="24" height="24" viewBox="0 0 120 120">
+            <circle class="loading-circle" cx="60" cy="60" r="50" />
         </svg>
 
-        <svg>
-            <circle class ="loading-circle" cx="60" cy="60" r="60"  />
+        <svg width="24" height="24" viewBox="0 0 120 120">
+            <circle class="loading-circle" cx="60" cy="60" r="50" />
         </svg>
     `
 
@@ -111,7 +111,7 @@ async function createCollage(imgCount, folderName, imgName, imgContainer){
 
         loadingTl.pause()
         //loadingArea.textContent = ""
-        //loadingArea.style.display = "none"
+        loadingArea.style.display = "none"
 
         gsap.to(imgContainer, {
             opacity: 1,
