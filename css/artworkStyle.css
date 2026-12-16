@@ -44,6 +44,7 @@
     padding-left: 12%;
     margin-top: 3%;
     height: 50vh;
+    position: fixed;
 }
 
 .loading-circle{
