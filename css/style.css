@@ -287,8 +287,11 @@ footer img{
     height: 2em;
     margin-left: 2px;
     margin-top: 5px;
-    }
+}
 
+.data{
+    font-family: Helvetica, sans-serif;
+}
 .return-btn{
     width: 20em;
     height: 3em;
@@ -504,15 +507,23 @@ footer{
 
 .designer-section{
     width: 20em;
+    
 }
 
 .contact-section{
    margin-left: 10px;
+   width: max-content;
+   height: fit-content;
+   font-size: 12px;
 }
 
 .return-btn{
-    padding: 25px;
+    padding: 10px;
     align-items: center;
+    width: 90%;
+    height: 3em;
+    margin-left: 10px;
+    margin-right: 10px;
 }
 
     .gallery-info{

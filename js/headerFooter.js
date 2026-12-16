@@ -70,10 +70,10 @@ footer.innerHTML =
 
     <div class="contact-section">
         <h2>Cellphone</h2>
-        <p>067 142 7657</p>
+        <p class="data">067 142 7657</p>
         <br>
         <h2>Email</h2>
-        <p>Sandile.moses@gmail.com</p>
+        <p class="data">Sandile.moses@gmail.com</p>
     
     
     </div>

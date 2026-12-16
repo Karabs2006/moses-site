@@ -38,15 +38,19 @@ images.forEach(img => {
 
 async function createCollage(imgCount, folderName, imgName, imgContainer){
     
+    let html = "";
+    
     for(let i = 1; i <= imgCount ; i++){
 
         if (!imgContainer) return;
 
-    imgContainer.innerHTML += `
+    html+= `
         <img class="gallery-img" id = "img-${i}" src="../media/${folderName}/${imgName} (${i}).jpeg" loading="lazy">
 
     `
     }
+
+    imgContainer.innerHTML = html;
 
     const images = document.querySelectorAll(".gallery-img");
 
